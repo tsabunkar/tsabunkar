@@ -67,7 +67,7 @@ Feel free to reach out for collaborations, tech discussions, or just to say hell
 <a href="https://buymeacoffee.com/tsabunkar" title="Buy Me a Coffee">
 <img src="https://raw.githubusercontent.com/tsabunkar/tsabunkar/master/icons/coffee.png" height="70" alt="Buy Me a Coffee"/>
 </a>
-<a href="https://excalidraw.com/#json=o1hsz6bA2ZicEg037sjHu,N6-TIwYAzNSKz7MV2CIO9w" title="Excalidraw Drawings">
+<a href="https://excalidraw.com/#json=mRnErc7ARcAh3ete9YlZB,HFZL6xp9VR6E0uTSU7jGyg" title="Excalidraw Drawings">
 <img src="https://raw.githubusercontent.com/tsabunkar/tsabunkar/master/icons/excalid.png" height="70" alt="Excalidraw"/>
 </a>
 <a href="https://www.youtube.com/@tsabunkar/videos" title="Youtube">
