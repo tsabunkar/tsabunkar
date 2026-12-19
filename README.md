@@ -75,10 +75,11 @@ Feel free to reach out for collaborations, tech discussions, or just to say hell
 ## 🎓 Professional Certifications
 
 <p align="center">
-<a href="https://www.credly.com/badges/c23f1207-d9b7-46a8-8ee0-0fe1df2a77d8/public_url">
-<img src="https://raw.githubusercontent.com/tsabunkar/tsabunkar/master/icons/saa.png" height="90" alt="AWS Solutions Architect Associate"/>
+<a href="https://www.credly.com/badges/c23f1207-d9b7-46a8-8ee0-0fe1df2a77d8/public_url" title="AWS Certified Solutions Architect – Associate (SAA-C03)">
+<img src="https://raw.githubusercontent.com/tsabunkar/tsabunkar/master/icons/saa.png" height="90" alt="AWS Certified Solutions Architect – Associate (SAA-C03)"/>
 </a>
-<a href="https://learn.microsoft.com/en-in/users/tsabunkar/credentials/1229eb7e415ebf32?ref=https%3A%2F%2Fwww.linkedin.com%2F" title="GitHub Copilot">
-<img src="https://raw.githubusercontent.com/tsabunkar/tsabunkar/master/icons/co-pilot.png" height="90" alt="GitHub Copilot"/>
+&nbsp;&nbsp;
+<a href="https://learn.microsoft.com/en-in/users/tsabunkar/credentials/1229eb7e415ebf32?ref=https%3A%2F%2Fwww.linkedin.com%2F" title="Microsoft Learn Credential: GitHub Copilot">
+<img src="https://raw.githubusercontent.com/tsabunkar/tsabunkar/master/icons/co-pilot.png" height="90" alt="Microsoft Learn Credential: GitHub Copilot"/>
 </a>
 </p>
